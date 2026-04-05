@@ -1,0 +1,3 @@
+{"lsn": 0, "txn_id": "ddl", "op": "CREATE_TABLE", "table": "users", "key": null, "before": null, "after": null, "meta": {"primary_key": "pk", "order": 4}, "ts": 1775328780.0876598}
+{"lsn": 1, "txn_id": "7581033d", "op": "INSERT", "table": "users", "key": 7, "before": null, "after": {"name": "alice", "pk": 7}, "meta": null, "ts": 1775328780.09297}
+{"lsn": 2, "txn_id": "7581033d", "op": "COMMIT", "table": null, "key": null, "before": null, "after": null, "meta": null, "ts": 1775328780.0950675}

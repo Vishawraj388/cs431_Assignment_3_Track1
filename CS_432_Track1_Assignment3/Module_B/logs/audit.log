@@ -1,0 +1,200 @@
+2026-03-20 21:08:30 | actor=kushal | source=API | table=member | action=UNAUTHORIZED_MEMBER_DELETE_ATTEMPT | details=member_id=1
+2026-03-20 21:08:30 | actor=kushal | source=API | table=complaint | action=INSERT | details=complaint_id=16, member_id=17
+2026-03-20 21:08:30 | actor=admin | source=API | table=member | action=INSERT | details=member_id=18, user_id=18
+2026-03-20 21:08:30 | actor=admin | source=API | table=users | action=INSERT | details=user_id=18, username=report.notebook.user
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=17, username=kushal
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=16, username=admin
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=15, username=admin2
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=14, username=admin1
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=13, username=vikas.staff
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=12, username=neha.staff
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=11, username=rohit.staff
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=10, username=riya
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=9, username=isha
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=8, username=dev
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=7, username=meera
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=6, username=arjun
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=5, username=amit
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=4, username=sneha
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=3, username=kunal
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=2, username=ananya
+2026-03-20 21:03:23 | actor=DIRECT_DB | source=DIRECT_DB | table=users | action=INSERT | details=user_id=1, username=rahul
+2026-03-21 03:15:37,156 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.7.20.75:5000
+2026-03-21 03:15:37,156 - [33mPress CTRL+C to quit[0m
+2026-03-21 03:15:37,166 -  * Restarting with stat
+2026-03-21 03:15:38,420 -  * Debugger is active!
+2026-03-21 03:15:38,442 -  * Debugger PIN: 703-386-746
+2026-03-21 03:15:43,992 - 127.0.0.1 - - [21/Mar/2026 03:15:43] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 03:15:44,327 - 127.0.0.1 - - [21/Mar/2026 03:15:44] "[31m[1mGET /isAuth HTTP/1.1[0m" 401 -
+2026-03-21 03:15:44,356 - 127.0.0.1 - - [21/Mar/2026 03:15:44] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 03:15:52,399 - 127.0.0.1 - - [21/Mar/2026 03:15:52] "POST /login HTTP/1.1" 200 -
+2026-03-21 03:15:52,425 - 127.0.0.1 - - [21/Mar/2026 03:15:52] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 03:15:52,497 - 127.0.0.1 - - [21/Mar/2026 03:15:52] "GET /isAuth HTTP/1.1" 200 -
+2026-03-21 03:15:52,506 - 127.0.0.1 - - [21/Mar/2026 03:15:52] "GET /audit_logs HTTP/1.1" 200 -
+2026-03-21 03:15:52,506 - 127.0.0.1 - - [21/Mar/2026 03:15:52] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-21 03:15:52,529 - 127.0.0.1 - - [21/Mar/2026 03:15:52] "GET /portfolio HTTP/1.1" 200 -
+2026-03-21 03:15:52,531 - 127.0.0.1 - - [21/Mar/2026 03:15:52] "GET /complaints HTTP/1.1" 200 -
+2026-03-21 03:16:08,089 - 127.0.0.1 - - [21/Mar/2026 03:16:08] "GET /portfolio HTTP/1.1" 200 -
+2026-03-21 03:17:04,511 - 127.0.0.1 - - [21/Mar/2026 03:17:04] "GET /complaints?status=open HTTP/1.1" 200 -
+2026-03-21 03:17:06,954 - 127.0.0.1 - - [21/Mar/2026 03:17:06] "GET /complaints?status=in%20progress HTTP/1.1" 200 -
+2026-03-21 03:17:10,888 - 127.0.0.1 - - [21/Mar/2026 03:17:10] "GET /complaints?status=assigned HTTP/1.1" 200 -
+2026-03-21 03:17:32,110 - 127.0.0.1 - - [21/Mar/2026 03:17:32] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 08:18:58,790 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.7.20.75:5000
+2026-03-21 08:18:58,792 - [33mPress CTRL+C to quit[0m
+2026-03-21 08:18:58,800 -  * Restarting with stat
+2026-03-21 08:18:59,414 -  * Debugger is active!
+2026-03-21 08:18:59,429 -  * Debugger PIN: 703-386-746
+2026-03-21 08:19:12,065 - 127.0.0.1 - - [21/Mar/2026 08:19:12] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 08:19:12,395 - 127.0.0.1 - - [21/Mar/2026 08:19:12] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 08:19:12,568 - 127.0.0.1 - - [21/Mar/2026 08:19:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-21 08:19:20,642 - 127.0.0.1 - - [21/Mar/2026 08:19:20] "POST /login HTTP/1.1" 200 -
+2026-03-21 08:19:20,661 - 127.0.0.1 - - [21/Mar/2026 08:19:20] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 08:19:20,735 - 127.0.0.1 - - [21/Mar/2026 08:19:20] "GET /isAuth HTTP/1.1" 200 -
+2026-03-21 08:19:20,745 - 127.0.0.1 - - [21/Mar/2026 08:19:20] "GET /audit_logs HTTP/1.1" 200 -
+2026-03-21 08:19:20,747 - 127.0.0.1 - - [21/Mar/2026 08:19:20] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-21 08:19:20,748 - 127.0.0.1 - - [21/Mar/2026 08:19:20] "GET /portfolio HTTP/1.1" 200 -
+2026-03-21 08:19:20,748 - 127.0.0.1 - - [21/Mar/2026 08:19:20] "GET /complaints HTTP/1.1" 200 -
+2026-03-21 08:20:35,850 - 127.0.0.1 - - [21/Mar/2026 08:20:35] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 08:25:15,015 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.7.20.75:5000
+2026-03-21 08:25:15,016 - [33mPress CTRL+C to quit[0m
+2026-03-21 08:25:15,021 -  * Restarting with stat
+2026-03-21 08:25:15,973 -  * Debugger is active!
+2026-03-21 08:25:15,993 -  * Debugger PIN: 703-386-746
+2026-03-21 08:25:20,811 - 127.0.0.1 - - [21/Mar/2026 08:25:20] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 08:25:27,270 - 127.0.0.1 - - [21/Mar/2026 08:25:27] "POST /login HTTP/1.1" 200 -
+2026-03-21 08:25:27,297 - 127.0.0.1 - - [21/Mar/2026 08:25:27] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 08:25:27,443 - 127.0.0.1 - - [21/Mar/2026 08:25:27] "GET /isAuth HTTP/1.1" 200 -
+2026-03-21 08:25:27,456 - 127.0.0.1 - - [21/Mar/2026 08:25:27] "GET /audit_logs HTTP/1.1" 200 -
+2026-03-21 08:25:27,459 - 127.0.0.1 - - [21/Mar/2026 08:25:27] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-21 08:25:27,472 - 127.0.0.1 - - [21/Mar/2026 08:25:27] "GET /portfolio HTTP/1.1" 200 -
+2026-03-21 08:25:27,474 - 127.0.0.1 - - [21/Mar/2026 08:25:27] "GET /complaints HTTP/1.1" 200 -
+2026-03-21 08:25:49,705 - 127.0.0.1 - - [21/Mar/2026 08:25:49] "GET /complaints?status=open HTTP/1.1" 200 -
+2026-03-21 08:26:15,646 - 127.0.0.1 - - [21/Mar/2026 08:26:15] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 08:27:26,560 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.7.20.75:5000
+2026-03-21 08:27:26,560 - [33mPress CTRL+C to quit[0m
+2026-03-21 08:27:26,582 -  * Restarting with stat
+2026-03-21 08:27:27,629 -  * Debugger is active!
+2026-03-21 08:27:27,651 -  * Debugger PIN: 703-386-746
+2026-03-21 08:27:30,455 - 127.0.0.1 - - [21/Mar/2026 08:27:30] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 08:27:30,681 - 127.0.0.1 - - [21/Mar/2026 08:27:30] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 08:28:56,442 - 127.0.0.1 - - [21/Mar/2026 08:28:56] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 08:31:03,193 - 127.0.0.1 - - [21/Mar/2026 08:31:03] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 08:31:12,470 - 127.0.0.1 - - [21/Mar/2026 08:31:12] "POST /login HTTP/1.1" 200 -
+2026-03-21 08:31:12,497 - 127.0.0.1 - - [21/Mar/2026 08:31:12] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 08:31:12,594 - 127.0.0.1 - - [21/Mar/2026 08:31:12] "GET /isAuth HTTP/1.1" 200 -
+2026-03-21 08:31:12,607 - 127.0.0.1 - - [21/Mar/2026 08:31:12] "GET /audit_logs HTTP/1.1" 200 -
+2026-03-21 08:31:12,610 - 127.0.0.1 - - [21/Mar/2026 08:31:12] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-21 08:31:12,625 - 127.0.0.1 - - [21/Mar/2026 08:31:12] "GET /portfolio HTTP/1.1" 200 -
+2026-03-21 08:31:12,626 - 127.0.0.1 - - [21/Mar/2026 08:31:12] "GET /complaints HTTP/1.1" 200 -
+2026-03-21 08:32:04,983 - 127.0.0.1 - - [21/Mar/2026 08:32:04] "GET /complaints?status=closed HTTP/1.1" 200 -
+2026-03-21 08:32:09,008 - 127.0.0.1 - - [21/Mar/2026 08:32:09] "GET /complaints HTTP/1.1" 200 -
+2026-03-21 08:32:13,489 - 127.0.0.1 - - [21/Mar/2026 08:32:13] "PATCH /complaints/4 HTTP/1.1" 200 -
+2026-03-21 08:32:13,500 - 127.0.0.1 - - [21/Mar/2026 08:32:13] "GET /complaints HTTP/1.1" 200 -
+2026-03-21 08:32:13,501 - 127.0.0.1 - - [21/Mar/2026 08:32:13] "GET /audit_logs HTTP/1.1" 200 -
+2026-03-21 08:32:18,673 - 127.0.0.1 - - [21/Mar/2026 08:32:18] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 08:32:18,762 - 127.0.0.1 - - [21/Mar/2026 08:32:18] "GET /isAuth HTTP/1.1" 200 -
+2026-03-21 08:32:18,775 - 127.0.0.1 - - [21/Mar/2026 08:32:18] "GET /audit_logs HTTP/1.1" 200 -
+2026-03-21 08:32:18,776 - 127.0.0.1 - - [21/Mar/2026 08:32:18] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-21 08:32:18,791 - 127.0.0.1 - - [21/Mar/2026 08:32:18] "GET /portfolio HTTP/1.1" 200 -
+2026-03-21 08:32:18,793 - 127.0.0.1 - - [21/Mar/2026 08:32:18] "GET /complaints HTTP/1.1" 200 -
+2026-03-21 08:32:20,278 - 127.0.0.1 - - [21/Mar/2026 08:32:20] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 08:32:20,352 - 127.0.0.1 - - [21/Mar/2026 08:32:20] "GET /isAuth HTTP/1.1" 200 -
+2026-03-21 08:32:20,365 - 127.0.0.1 - - [21/Mar/2026 08:32:20] "GET /audit_logs HTTP/1.1" 200 -
+2026-03-21 08:32:20,367 - 127.0.0.1 - - [21/Mar/2026 08:32:20] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-21 08:32:20,384 - 127.0.0.1 - - [21/Mar/2026 08:32:20] "GET /portfolio HTTP/1.1" 200 -
+2026-03-21 08:32:20,387 - 127.0.0.1 - - [21/Mar/2026 08:32:20] "GET /complaints HTTP/1.1" 200 -
+2026-03-21 08:32:32,657 - 127.0.0.1 - - [21/Mar/2026 08:32:32] "GET /complaints?status=closed HTTP/1.1" 200 -
+2026-03-21 08:32:45,666 - 127.0.0.1 - - [21/Mar/2026 08:32:45] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 08:32:45,730 - 127.0.0.1 - - [21/Mar/2026 08:32:45] "GET /isAuth HTTP/1.1" 200 -
+2026-03-21 08:32:45,742 - 127.0.0.1 - - [21/Mar/2026 08:32:45] "GET /audit_logs HTTP/1.1" 200 -
+2026-03-21 08:32:45,743 - 127.0.0.1 - - [21/Mar/2026 08:32:45] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-21 08:32:45,755 - 127.0.0.1 - - [21/Mar/2026 08:32:45] "GET /portfolio HTTP/1.1" 200 -
+2026-03-21 08:32:45,756 - 127.0.0.1 - - [21/Mar/2026 08:32:45] "GET /complaints HTTP/1.1" 200 -
+2026-03-21 08:32:58,415 - 127.0.0.1 - - [21/Mar/2026 08:32:58] "PATCH /complaints/16 HTTP/1.1" 200 -
+2026-03-21 08:32:58,427 - 127.0.0.1 - - [21/Mar/2026 08:32:58] "GET /audit_logs HTTP/1.1" 200 -
+2026-03-21 08:32:58,428 - 127.0.0.1 - - [21/Mar/2026 08:32:58] "GET /complaints HTTP/1.1" 200 -
+2026-03-21 18:14:27,281 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.7.20.75:5000
+2026-03-21 18:14:27,282 - [33mPress CTRL+C to quit[0m
+2026-03-21 18:14:27,309 -  * Restarting with stat
+2026-03-21 18:14:27,923 -  * Debugger is active!
+2026-03-21 18:14:27,942 -  * Debugger PIN: 703-386-746
+2026-03-21 18:14:31,597 - 127.0.0.1 - - [21/Mar/2026 18:14:31] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 18:14:31,969 - 127.0.0.1 - - [21/Mar/2026 18:14:31] "[31m[1mGET /isAuth HTTP/1.1[0m" 401 -
+2026-03-21 18:14:31,995 - 127.0.0.1 - - [21/Mar/2026 18:14:31] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 18:14:31,997 - 127.0.0.1 - - [21/Mar/2026 18:14:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-21 18:14:32,066 - 127.0.0.1 - - [21/Mar/2026 18:14:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-21 18:15:04,398 -  * Detected change in 'c:\\Users\\kshit\\Desktop\\CS432_Track1_Submission\\Module_B\\app\\app.py', reloading
+2026-03-21 18:15:04,450 -  * Restarting with stat
+2026-03-21 18:15:04,864 -  * Debugger is active!
+2026-03-21 18:15:04,880 -  * Debugger PIN: 703-386-746
+2026-03-21 23:28:41,654 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.7.20.75:5000
+2026-03-21 23:28:41,654 - [33mPress CTRL+C to quit[0m
+2026-03-21 23:28:41,670 -  * Restarting with stat
+2026-03-21 23:28:42,114 -  * Debugger is active!
+2026-03-21 23:28:42,122 -  * Debugger PIN: 703-386-746
+2026-03-21 23:28:45,305 - 127.0.0.1 - - [21/Mar/2026 23:28:45] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 23:28:45,597 - 127.0.0.1 - - [21/Mar/2026 23:28:45] "GET /login_page HTTP/1.1" 200 -
+2026-03-21 23:28:45,752 - 127.0.0.1 - - [21/Mar/2026 23:28:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-21 23:28:58,182 - 127.0.0.1 - - [21/Mar/2026 23:28:58] "POST /login HTTP/1.1" 200 -
+2026-03-21 23:28:58,209 - 127.0.0.1 - - [21/Mar/2026 23:28:58] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-21 23:28:58,295 - 127.0.0.1 - - [21/Mar/2026 23:28:58] "GET /isAuth HTTP/1.1" 200 -
+2026-03-21 23:28:58,308 - 127.0.0.1 - - [21/Mar/2026 23:28:58] "GET /audit_logs HTTP/1.1" 200 -
+2026-03-21 23:28:58,308 - 127.0.0.1 - - [21/Mar/2026 23:28:58] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-21 23:28:58,326 - 127.0.0.1 - - [21/Mar/2026 23:28:58] "GET /portfolio HTTP/1.1" 200 -
+2026-03-21 23:28:58,328 - 127.0.0.1 - - [21/Mar/2026 23:28:58] "GET /complaints HTTP/1.1" 200 -
+2026-03-22 02:05:56,569 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.7.36.116:5000
+2026-03-22 02:05:56,569 - [33mPress CTRL+C to quit[0m
+2026-03-22 02:05:56,571 -  * Restarting with stat
+2026-03-22 02:05:56,828 -  * Debugger is active!
+2026-03-22 02:05:56,837 -  * Debugger PIN: 106-021-957
+2026-03-22 02:06:07,600 - 127.0.0.1 - - [22/Mar/2026 02:06:07] "GET /login_page HTTP/1.1" 200 -
+2026-03-22 02:06:07,710 - 127.0.0.1 - - [22/Mar/2026 02:06:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-22 02:06:17,766 - 127.0.0.1 - - [22/Mar/2026 02:06:17] "POST /login HTTP/1.1" 200 -
+2026-03-22 02:06:17,796 - 127.0.0.1 - - [22/Mar/2026 02:06:17] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-22 02:06:17,833 - 127.0.0.1 - - [22/Mar/2026 02:06:17] "GET /isAuth HTTP/1.1" 200 -
+2026-03-22 02:06:17,843 - 127.0.0.1 - - [22/Mar/2026 02:06:17] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-22 02:06:17,854 - 127.0.0.1 - - [22/Mar/2026 02:06:17] "GET /portfolio HTTP/1.1" 200 -
+2026-03-22 02:06:17,856 - 127.0.0.1 - - [22/Mar/2026 02:06:17] "GET /complaints HTTP/1.1" 200 -
+2026-03-22 02:10:33,717 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.7.36.116:5000
+2026-03-22 02:10:33,717 - [33mPress CTRL+C to quit[0m
+2026-03-22 02:10:33,717 -  * Restarting with stat
+2026-03-22 02:10:33,971 -  * Debugger is active!
+2026-03-22 02:10:33,980 -  * Debugger PIN: 106-021-957
+2026-03-22 02:10:43,547 - 127.0.0.1 - - [22/Mar/2026 02:10:43] "GET /login_page HTTP/1.1" 200 -
+2026-03-22 02:10:43,615 - 127.0.0.1 - - [22/Mar/2026 02:10:43] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-22 02:10:43,692 - 127.0.0.1 - - [22/Mar/2026 02:10:43] "GET /isAuth HTTP/1.1" 200 -
+2026-03-22 02:10:43,705 - 127.0.0.1 - - [22/Mar/2026 02:10:43] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-22 02:10:43,714 - 127.0.0.1 - - [22/Mar/2026 02:10:43] "GET /portfolio HTTP/1.1" 200 -
+2026-03-22 02:10:43,714 - 127.0.0.1 - - [22/Mar/2026 02:10:43] "GET /complaints HTTP/1.1" 200 -
+2026-03-22 02:10:45,213 - 127.0.0.1 - - [22/Mar/2026 02:10:45] "GET /login_page HTTP/1.1" 200 -
+2026-03-22 02:10:52,473 - 127.0.0.1 - - [22/Mar/2026 02:10:52] "POST /login HTTP/1.1" 200 -
+2026-03-22 02:10:52,483 - 127.0.0.1 - - [22/Mar/2026 02:10:52] "GET /portfolio_page HTTP/1.1" 200 -
+2026-03-22 02:10:52,518 - 127.0.0.1 - - [22/Mar/2026 02:10:52] "GET /isAuth HTTP/1.1" 200 -
+2026-03-22 02:10:52,526 - 127.0.0.1 - - [22/Mar/2026 02:10:52] "GET /complaint_metadata HTTP/1.1" 200 -
+2026-03-22 02:10:52,534 - 127.0.0.1 - - [22/Mar/2026 02:10:52] "GET /portfolio HTTP/1.1" 200 -
+2026-03-22 02:10:52,543 - 127.0.0.1 - - [22/Mar/2026 02:10:52] "GET /complaints HTTP/1.1" 200 -
+2026-03-22 02:10:55,270 - 127.0.0.1 - - [22/Mar/2026 02:10:55] "GET /login_page HTTP/1.1" 200 -

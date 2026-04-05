@@ -1,0 +1,5 @@
+{"lsn": 0, "txn_id": "ddl", "op": "CREATE_TABLE", "table": "t", "key": null, "before": null, "after": null, "meta": {"primary_key": "id", "order": 4}, "ts": 1775328802.2697098}
+{"lsn": 1, "txn_id": "2323fe67", "op": "INSERT", "table": "t", "key": 1, "before": null, "after": {"id": 1, "v": "first"}, "meta": null, "ts": 1775328802.2742264}
+{"lsn": 2, "txn_id": "2323fe67", "op": "COMMIT", "table": null, "key": null, "before": null, "after": null, "meta": null, "ts": 1775328802.2742264}
+{"lsn": 3, "txn_id": "eaa0b379", "op": "UPDATE", "table": "t", "key": 1, "before": {"id": 1, "v": "first"}, "after": {"id": 1, "v": "second"}, "meta": null, "ts": 1775328802.278936}
+{"lsn": 4, "txn_id": "eaa0b379", "op": "COMMIT", "table": null, "key": null, "before": null, "after": null, "meta": null, "ts": 1775328802.278936}
